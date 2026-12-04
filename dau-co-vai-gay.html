@@ -41,6 +41,18 @@ li{margin-bottom:8px}
 .rel{margin-top:28px}.rel a{color:#f97316;font-weight:700}
 footer{text-align:center;padding:22px 20px;background:#536950;font-size:14px;margin-top:30px}
 footer p{margin:0 0 6px;color:#fff}footer a{color:#fff}
+.fab{position:fixed;right:14px;bottom:18px;z-index:999;display:flex;flex-direction:column;gap:12px}
+.fab a{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.45);animation:buzz 3.6s infinite,ripple 2s infinite}
+.fab a:nth-child(2){animation-delay:.5s,.4s}
+.fab a:nth-child(3){animation-delay:1s,.8s}
+.fab a:nth-child(4){animation-delay:1.5s,1.2s}
+.fab a img{width:32px;height:32px}
+.fab a svg{width:28px;height:28px;fill:#fff}
+.fab .call{background:#16a34a}
+.fab .map{background:#f97316}
+@keyframes buzz{0%,32%,100%{transform:rotate(0)}4%{transform:rotate(-16deg)}8%{transform:rotate(16deg)}12%{transform:rotate(-14deg)}16%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}24%{transform:rotate(8deg)}28%{transform:rotate(0)}}
+@keyframes ripple{0%{box-shadow:0 6px 16px rgba(0,0,0,.45),0 0 0 0 rgba(249,115,22,.6)}70%,100%{box-shadow:0 6px 16px rgba(0,0,0,.45),0 0 0 16px rgba(249,115,22,0)}}
+@media(prefers-reduced-motion:reduce){.fab a{animation:none}}
 </style>
 </head>
 <body>
@@ -99,5 +111,11 @@ footer p{margin:0 0 6px;color:#fff}footer a{color:#fff}
 <p><b>Giải Cơ &amp; Massage Cổ Vai Gáy Thủ Đức - Dương Stretching</b></p>
 <p>24/2/5b đường 23, KDC Thành Uỷ, Hiệp Bình Chánh, Thủ Đức – <a href="tel:0961014099">0961014099</a></p>
 </footer>
+<div class="fab">
+ <a href="https://www.facebook.com/profile.php?id=100063481373618" target="_blank" rel="noopener" aria-label="Facebook Dương Stretching"><img src="facebook.png" alt=""></a>
+ <a href="https://zalo.me/0961014099" target="_blank" rel="noopener" aria-label="Nhắn Zalo đặt lịch"><img src="zalo.png" alt=""></a>
+ <a class="call" href="tel:0961014099" aria-label="Gọi 0961014099"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></a>
+ <a class="map" href="https://www.google.com/maps/place/Gi%E1%BA%A3i+C%C6%A1+%26+Massage+C%E1%BB%95+Vai+G%C3%A1y+Th%E1%BB%A7+%C4%90%E1%BB%A9c+-+D%C6%B0%C6%A1ng+Stretching/@10.8282823,106.7262961,17z/data=!3m1!4b1!4m6!3m5!1s0x3174d9513a3f5a65:0x20fc2cad240e9471!8m2!3d10.8282823!4d106.7262961!16s%2Fg%2F11vrclbcd3" target="_blank" rel="noopener" aria-label="Chỉ đường đến Dương Stretching"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg></a>
+</div>
 </body>
 </html>
