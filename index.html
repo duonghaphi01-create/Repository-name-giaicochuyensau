@@ -71,7 +71,7 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"Roboto",sans-serif;background:linear-gradient(135deg,#020617,#536950,#020617);background-attachment:fixed;color:#fff;-webkit-font-smoothing:antialiased;padding-bottom:70px;line-height:1.55}
+body{margin:0;font-family:"Roboto",sans-serif;background:linear-gradient(135deg,#020617,#536950,#020617);background-attachment:fixed;color:#fff;-webkit-font-smoothing:antialiased;line-height:1.55}
 h1,h2,h3{line-height:1.3}
 a{color:inherit}
 .wrap{max-width:1100px;margin:auto;padding:0 20px}
@@ -83,7 +83,9 @@ h2{font-size:26px;margin:0 0 8px;text-align:center}
 .top{position:sticky;top:0;z-index:50;background:rgba(2,6,23,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.12)}
 .top .wrap{display:flex;align-items:center;gap:14px;padding-top:8px;padding-bottom:8px}
 .top img{height:44px;width:auto}
-nav{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;flex:1;justify-content:flex-end}
+nav{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;flex:1;justify-content:flex-start;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media(min-width:800px){nav{justify-content:flex-end}}
 nav a{padding:8px 10px;text-decoration:none;font-size:15px;color:#fff;flex-shrink:0}
 nav a:hover{color:#f97316}
 
@@ -136,11 +138,9 @@ footer p{margin:0 0 8px;color:#fff}
 .social img{width:26px;height:26px}
 
 /* THANH ĐẶT LỊCH CỐ ĐỊNH */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:99;display:flex;background:#020617;border-top:1px solid rgba(255,255,255,.2)}
-.bar a{flex:1;text-align:center;padding:14px 4px;text-decoration:none;font-weight:700;font-size:15px;color:#fff}
-.bar a:nth-child(2){background:#f97316}
 @media(min-width:800px){.hero h1{font-size:40px}h2{font-size:30px}}
 .hero .hero-photo{width:100%;max-width:720px;height:auto;border-radius:18px;margin-top:26px;box-shadow:0 15px 35px rgba(0,0,0,.45)}
+.card img.pk{height:auto;aspect-ratio:4/3;object-fit:cover}
 .card img.ph{height:240px;object-position:center 55%}
 .card img.tall{height:260px}
 .vid{display:block;width:100%;max-width:340px;margin:0 auto;border-radius:16px;background:#000;box-shadow:0 15px 35px rgba(0,0,0,.45)}
@@ -149,6 +149,18 @@ footer p{margin:0 0 8px;color:#fff}
 .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:18px;text-align:center}
 .fact b{display:block;font-size:26px;color:#f97316;margin-bottom:4px}
 .fact span{color:#e5efe6}
+.fab{position:fixed;right:14px;bottom:18px;z-index:999;display:flex;flex-direction:column;gap:12px}
+.fab a{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;box-shadow:0 6px 16px rgba(0,0,0,.45);animation:buzz 3.6s infinite,ripple 2s infinite}
+.fab a:nth-child(2){animation-delay:.5s,.4s}
+.fab a:nth-child(3){animation-delay:1s,.8s}
+.fab a:nth-child(4){animation-delay:1.5s,1.2s}
+.fab a img{width:32px;height:32px}
+.fab a svg{width:28px;height:28px;fill:#fff}
+.fab .call{background:#16a34a}
+.fab .map{background:#f97316}
+@keyframes buzz{0%,32%,100%{transform:rotate(0)}4%{transform:rotate(-16deg)}8%{transform:rotate(16deg)}12%{transform:rotate(-14deg)}16%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}24%{transform:rotate(8deg)}28%{transform:rotate(0)}}
+@keyframes ripple{0%{box-shadow:0 6px 16px rgba(0,0,0,.45),0 0 0 0 rgba(249,115,22,.6)}70%,100%{box-shadow:0 6px 16px rgba(0,0,0,.45),0 0 0 16px rgba(249,115,22,0)}}
+@media(prefers-reduced-motion:reduce){.fab a{animation:none}}
 </style>
 </head>
 
@@ -159,10 +171,7 @@ footer p{margin:0 0 8px;color:#fff}
   <a href="#"><img src="Logo.png" alt="Logo Dương Stretching"></a>
   <nav>
    <a href="#ve-duong">Giới thiệu</a>
-   <a href="#vi-sao">Vì sao chọn</a>
    <a href="#banggia">Bảng giá</a>
-   <a href="#quytrinh">Quy trình</a>
-   <a href="#khong-gian">Hình ảnh</a>
    <a href="#khach-noi">Đánh giá</a>
    <a href="#hoidap">Hỏi đáp</a>
    <a href="#blog">Kiến thức</a>
@@ -264,7 +273,7 @@ footer p{margin:0 0 8px;color:#fff}
   <p class="sub">Giá rõ ràng, không phát sinh. Chọn gói theo vùng cơ bạn muốn thả lỏng.</p>
   <div class="grid">
    <div class="card">
-    <img src="image/giai-co-phuc-hoi-40phut.png" alt="Gói giải cơ phục hồi 40 phút cổ vai gáy" loading="lazy">
+    <img class="pk" src="image/goi-giai-co-phuc-hoi-40-phut.webp" alt="Gói Giải Cơ Phục Hồi 40 phút tại Dương Stretching Thủ Đức" loading="lazy">
     <div class="cc"><span class="badge">Hợp lần đầu</span>
     <h3>Giải Cơ Phục Hồi - 40 phút</h3>
     <ul><li>Giải cơ 1 vùng, giảm căng mỏi tập trung</li><li>Làm nóng mô cơ</li><li>Xác định vùng cơ căng</li><li>Phạm vi: cổ vai gáy hoặc lưng</li></ul>
@@ -272,7 +281,7 @@ footer p{margin:0 0 8px;color:#fff}
     <a class="cta" href="https://zalo.me/0961014099" target="_blank" rel="noopener">Đặt ngay</a></div>
    </div>
    <div class="card">
-    <img src="image/giaico-massage-60phut.png" alt="Gói giải cơ massage 60 phút vai lưng" loading="lazy">
+    <img class="pk" src="image/goi-giai-co-massage-60-phut.webp" alt="Gói Giải Cơ và Massage 60 phút tại Dương Stretching Thủ Đức" loading="lazy">
     <div class="cc"><span class="badge">Được chọn nhiều</span>
     <h3>Giải Cơ - Massage - 60 phút</h3>
     <ul><li>Giãn cơ sâu kết hợp massage</li><li>Xử lý vùng căng mỏi chính</li><li>Day ấn theo thớ cơ</li><li>Phạm vi: vai + lưng</li></ul>
@@ -280,7 +289,7 @@ footer p{margin:0 0 8px;color:#fff}
     <a class="cta" href="https://zalo.me/0961014099" target="_blank" rel="noopener">Đặt ngay</a></div>
    </div>
    <div class="card">
-    <img src="image/massage-giaico-90phut.png" alt="Gói massage giải cơ toàn thân 90 phút" loading="lazy">
+    <img class="pk" src="image/goi-massage-giai-co-90-phut.webp" alt="Gói Giải Cơ và Massage 90 phút toàn thân tại Dương Stretching Thủ Đức" loading="lazy">
     <div class="cc"><span class="badge">Toàn thân</span>
     <h3>Massage - Giải cơ 90 phút</h3>
     <ul><li>Thư giãn sâu toàn thân</li><li>Giải phóng dính cơ</li><li>Giảm căng kéo</li><li>Phạm vi: toàn thân</li></ul>
@@ -439,11 +448,11 @@ footer p{margin:0 0 8px;color:#fff}
  <p>Dịch vụ giãn cơ, thư giãn; không phải cơ sở khám chữa bệnh.</p>
 </footer>
 
-<div class="bar">
- <a href="tel:0961014099">Gọi ngay</a>
- <a href="https://zalo.me/0961014099" target="_blank" rel="noopener">Đặt lịch Zalo</a>
- <a href="https://www.google.com/maps/place/Gi%E1%BA%A3i+C%C6%A1+%26+Massage+C%E1%BB%95+Vai+G%C3%A1y+Th%E1%BB%A7+%C4%90%E1%BB%A9c+-+D%C6%B0%C6%A1ng+Stretching/@10.8282823,106.7262961,17z/data=!3m1!4b1!4m6!3m5!1s0x3174d9513a3f5a65:0x20fc2cad240e9471!8m2!3d10.8282823!4d106.7262961!16s%2Fg%2F11vrclbcd3" target="_blank" rel="noopener">Chỉ đường</a>
+<div class="fab">
+ <a href="https://www.facebook.com/profile.php?id=100063481373618" target="_blank" rel="noopener" aria-label="Facebook Dương Stretching"><img src="facebook.png" alt=""></a>
+ <a href="https://zalo.me/0961014099" target="_blank" rel="noopener" aria-label="Nhắn Zalo đặt lịch"><img src="zalo.png" alt=""></a>
+ <a class="call" href="tel:0961014099" aria-label="Gọi 0961014099"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg></a>
+ <a class="map" href="https://www.google.com/maps/place/Gi%E1%BA%A3i+C%C6%A1+%26+Massage+C%E1%BB%95+Vai+G%C3%A1y+Th%E1%BB%A7+%C4%90%E1%BB%A9c+-+D%C6%B0%C6%A1ng+Stretching/@10.8282823,106.7262961,17z/data=!3m1!4b1!4m6!3m5!1s0x3174d9513a3f5a65:0x20fc2cad240e9471!8m2!3d10.8282823!4d106.7262961!16s%2Fg%2F11vrclbcd3" target="_blank" rel="noopener" aria-label="Chỉ đường đến Dương Stretching"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg></a>
 </div>
-
 </body>
 </html>
