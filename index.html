@@ -224,6 +224,13 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
 .newp{color:#fbbf77;font-size:14px;font-weight:600;margin:0 0 6px}
 @media(max-width:600px){.cp-mid,.cp-mid h2{text-align:center}}
 @media(prefers-reduced-motion:reduce){.coupon{animation:none}}
+.promo-pill{position:fixed;left:12px;bottom:18px;z-index:998;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 8px;border-radius:999px;background:rgba(2,6,23,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1.5px dashed #f97316;box-shadow:0 8px 24px rgba(0,0,0,.45);animation:pillglow 2.4s infinite;transition:opacity .3s,translate .3s}
+.promo-pill a{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding-right:4px}
+.promo-pill b{background:linear-gradient(135deg,#fb923c,#f97316);color:#fff;border-radius:999px;padding:6px 10px;font-size:15px}
+.promo-pill button{border:0;background:rgba(255,255,255,.14);color:#fff;width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1;padding:0}
+.promo-pill.off{opacity:0;pointer-events:none;translate:0 20px}
+@keyframes pillglow{0%,100%{box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 0 rgba(249,115,22,.5)}60%{box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 12px rgba(249,115,22,0)}}
+@media(prefers-reduced-motion:reduce){.promo-pill{animation:none}}
 </style>
 </head>
 
@@ -566,6 +573,18 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
  };
  document.getElementById('cpcopy').onclick=function(){copy(code);note.textContent='Đã sao chép mã '+code+'.'};
  document.getElementById('cpzalo').onclick=function(){copy('Mình là khách mới, mã ưu đãi của mình là '+code+'. Mình muốn đặt lịch giải cơ.');note.textContent='Đã sao chép tin nhắn kèm mã, bạn dán vào Zalo để gửi quán.'};
+})();
+</script>
+<div class="promo-pill" id="promo"><a href="#uu-dai"><b>-20%</b><span id="promoTxt">Khách mới · Nhận mã</span></a><button type="button" id="promoX" aria-label="Ẩn ưu đãi">&times;</button></div>
+<script>
+(function(){
+ var p=document.getElementById('promo'),x=document.getElementById('promoX'),closed=false;
+ try{closed=sessionStorage.getItem('dst_pill')==='1'}catch(e){}
+ if(closed)p.classList.add('off');
+ x.onclick=function(){p.classList.add('off');closed=true;try{sessionStorage.setItem('dst_pill','1')}catch(e){}};
+ try{var c=localStorage.getItem('dst_code');if(c)document.getElementById('promoTxt').textContent='Mã của bạn: '+c}catch(e){}
+ var ban=document.getElementById('uu-dai');
+ if(ban&&'IntersectionObserver' in window){new IntersectionObserver(function(en){if(!closed)p.classList.toggle('off',en[0].isIntersecting)},{threshold:.3}).observe(ban)}
 })();
 </script>
 <div class="fab">
