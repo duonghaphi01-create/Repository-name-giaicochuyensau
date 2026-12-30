@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://giaicochuyensau.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");window.NY=new Date()<new Date("2027-02-01T00:00:00+07:00")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -231,33 +231,31 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
 .promo-pill.off{opacity:0;pointer-events:none;translate:0 20px}
 @keyframes pillglow{0%,100%{box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 0 rgba(249,115,22,.5)}60%{box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 12px rgba(249,115,22,0)}}
 @media(prefers-reduced-motion:reduce){.promo-pill{animation:none}}
-/* ===== GIÁNG SINH 2026 (trang chủ, tự tắt sau 03/01/2027) ===== */
-.snow{position:fixed;inset:0;pointer-events:none;z-index:900}
-.xmas .top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;pointer-events:none;background:radial-gradient(circle at 8px 3px,#ef4444 3px,transparent 3.5px) 0 0/32px 6px repeat-x,radial-gradient(circle at 24px 3px,#fbbf24 3px,transparent 3.5px) 0 0/32px 6px repeat-x;animation:twinkle 1.6s ease-in-out infinite alternate}
-@keyframes twinkle{from{opacity:.4}to{opacity:1}}
-.xmas .hero::after{background:#ef4444;opacity:.2}
-.hero p.xgreet{display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:rgba(239,68,68,.18);border:1px solid rgba(252,165,165,.5);font-size:14px;font-weight:600;color:#fff}
-.hatwrap{position:relative;display:inline-block;line-height:0}
-.hero .hatwrap{margin-top:26px}
-.top .hatwrap{margin-top:4px}
-.hat{position:absolute;left:5%;top:-21%;width:22%;height:auto;pointer-events:none;transform:rotate(-14deg);transform-origin:20% 90%;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4));animation:hatsway 3.6s ease-in-out infinite}
-@keyframes hatsway{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(-9deg)}}
-#xsplash{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#fff;cursor:pointer;background:radial-gradient(60% 45% at 50% 38%,rgba(239,68,68,.42),transparent 70%),radial-gradient(50% 40% at 15% 85%,rgba(34,197,94,.28),transparent 70%),radial-gradient(45% 35% at 90% 15%,rgba(251,191,36,.22),transparent 70%),rgba(2,6,23,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);animation:xsin .5s ease both,xsout .6s ease 3.5s forwards;overflow:hidden}
-#xsplash.out{opacity:0;transform:scale(1.04);transition:opacity .6s,transform .6s;pointer-events:none}
-@keyframes xsin{from{opacity:0}}
-@keyframes xsout{to{opacity:0;visibility:hidden;pointer-events:none}}
-.xs-in{position:relative;z-index:1}
-.xs-t{font-weight:800;font-size:clamp(46px,15vw,104px);line-height:1.02;color:#fde68a;animation:xsrise 1.3s cubic-bezier(.2,.7,.2,1) both}
-@supports((-webkit-background-clip:text) or (background-clip:text)){.xs-t{background:linear-gradient(100deg,#fcd34d 0%,#fff 22%,#fde68a 40%,#fda4af 58%,#fff 78%,#fcd34d 100%);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:xsrise 1.3s cubic-bezier(.2,.7,.2,1) both,xsshine 3s linear infinite}}
-@keyframes xsrise{from{opacity:0;filter:blur(18px) drop-shadow(0 0 0 rgba(255,214,107,0));letter-spacing:.35em;transform:translateY(26px) scale(.96)}to{opacity:1;filter:blur(0) drop-shadow(0 0 18px rgba(255,214,107,.45));letter-spacing:.01em;transform:none}}
-@keyframes xsshine{to{background-position:-260% 0}}
-.xs-y{font-size:clamp(18px,5vw,28px);font-weight:600;letter-spacing:.5em;padding-left:.5em;color:#fde68a;margin:12px 0 14px;opacity:0;animation:xsfade .8s ease .9s forwards}
-.xs-s{max-width:460px;margin:0 auto;color:#e8f1ea;font-size:16px;opacity:0;animation:xsfade .8s ease 1.2s forwards}
-.xs-h{margin-top:22px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#b9cbbd;opacity:0;animation:xsfade .8s ease 1.8s forwards}
-@keyframes xsfade{to{opacity:1}}
-.xs-sp{position:absolute;pointer-events:none;background:#fff7d6;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);opacity:0;animation:xstw 2.2s ease-in-out infinite}
-@keyframes xstw{0%,100%{opacity:0;transform:scale(.2) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
-@media(prefers-reduced-motion:reduce){.hat,.xmas .top::after{animation:none}}
+/* ===== NĂM MỚI 2027 ===== */
+.fw{position:fixed;left:0;top:0;pointer-events:none;z-index:900}
+.fw.front{z-index:2001}
+.bling{font-weight:800;line-height:1.2;color:#fde68a}
+@supports((-webkit-background-clip:text) or (background-clip:text)){.bling{background:linear-gradient(100deg,#f59e0b 0%,#fde68a 20%,#fff 30%,#fbbf24 45%,#ff8fab 60%,#fff 72%,#fde68a 85%,#f59e0b 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3s linear infinite;filter:drop-shadow(0 0 14px rgba(251,191,36,.55))}}
+@keyframes shine{to{background-position:-250% 0}}
+.nyhead{position:relative;margin:0 auto 18px;padding:10px 0;max-width:720px}
+.nyhead .bling{display:block;font-size:clamp(30px,8.5vw,60px)}
+.hero .nyhead p{margin:6px auto 0;font-size:15px;font-weight:600;color:#fde68a}
+.spark{position:absolute;pointer-events:none;background:#fff7d6;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);opacity:0;animation:tw 2.2s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+.ny .coupon{border-color:#fbbf24;background:linear-gradient(135deg,rgba(185,28,28,.55),rgba(251,191,36,.18))}
+.ny .cp-left b,.ny .price{color:#fcd34d}
+.ny .cp-left small{display:block;font-weight:700;margin-bottom:6px}
+.rates{list-style:none;padding:0;margin:8px 0;display:flex;gap:8px;flex-wrap:wrap}
+.rates li{padding:6px 12px;border-radius:999px;border:1px solid rgba(253,230,138,.6);background:rgba(0,0,0,.25);font-weight:600;font-size:14px}
+@media(max-width:600px){.rates{justify-content:center}}
+.price s{font-size:16px;font-weight:600;color:#a9bdb0;margin-right:8px}
+#nysplash{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;overflow:hidden;background:radial-gradient(60% 45% at 50% 40%,rgba(185,28,28,.55),transparent 70%),rgba(2,6,23,.94);transition:opacity .6s}
+#nysplash.out{opacity:0;pointer-events:none}
+#nysplash .bling{font-size:clamp(44px,13vw,96px)}
+#nysplash .yr{font-size:clamp(80px,28vw,200px);line-height:1.05}
+#nysplash p{color:#fff;max-width:440px;margin:12px auto;font-size:17px}
+#nysplash small{color:#b9cbbd;letter-spacing:2px;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){.bling,.spark{animation:none}}
 </style>
 </head>
 
@@ -583,11 +581,11 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
 </script>
 <script>
 (function(){
- var K='dst_code',A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+ var K=window.NY?'dst_ny_code':'dst_code',A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
  var g=document.getElementById('cpget'); if(!g)return;
  var code=null;
  try{code=localStorage.getItem(K)}catch(e){}
- function make(){var a=new Uint32Array(4);(window.crypto||window.msCrypto).getRandomValues(a);var s='VC20DST';for(var i=0;i<4;i++)s+=A.charAt(a[i]%A.length);return s}
+ function make(){var a=new Uint32Array(4);(window.crypto||window.msCrypto).getRandomValues(a);var s=window.NY?'NY27DST':'VC20DST';for(var i=0;i<4;i++)s+=A.charAt(a[i]%A.length);return s}
  function copy(t){
   if(navigator.clipboard&&navigator.clipboard.writeText){return navigator.clipboard.writeText(t).catch(function(){})}
   var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);
@@ -599,7 +597,7 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
   document.getElementById('cpbox').hidden=false;g.hidden=true;
  };
  document.getElementById('cpcopy').onclick=function(){copy(code);note.textContent='Đã sao chép mã '+code+'.'};
- document.getElementById('cpzalo').onclick=function(){copy('Mình là khách mới, mã ưu đãi của mình là '+code+'. Mình muốn đặt lịch giải cơ.');note.textContent='Đã sao chép tin nhắn kèm mã, bạn dán vào Zalo để gửi quán.'};
+ document.getElementById('cpzalo').onclick=function(){copy((window.NY?'Mã ưu đãi Năm Mới 2027 của mình là ':'Mình là khách mới, mã ưu đãi của mình là ')+code+'. Mình muốn đặt lịch giải cơ.');note.textContent='Đã sao chép tin nhắn kèm mã, bạn dán vào Zalo để gửi quán.'};
 })();
 </script>
 <div class="promo-pill" id="promo"><a href="#uu-dai"><b>-20%</b><span id="promoTxt">Khách mới · Nhận mã</span></a><button type="button" id="promoX" aria-label="Ẩn ưu đãi">&times;</button></div>
@@ -614,56 +612,67 @@ button.cta.alt{border:1.5px solid rgba(255,255,255,.55)}
  if(ban&&'IntersectionObserver' in window){new IntersectionObserver(function(en){if(!closed)p.classList.toggle('off',en[0].isIntersecting)},{threshold:.3}).observe(ban)}
 })();
 </script>
-<!-- GIÁNG SINH: có thể xóa cả khối này sau mùa lễ. Đổi SPLASH=false để tắt màn chào -->
+<!-- NĂM MỚI 2027: tự tắt sau ngày kết thúc (xem window.NY ở đầu trang). Đổi SPLASH=false để tắt màn chào -->
 <script>
 (function(){
- var SPLASH=true;
- if(new Date()>=new Date('2027-01-03T00:00:00+07:00'))return;
- var root=document.documentElement,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
- root.classList.add('xmas');
- /* 1. Nón Noel trên logo */
- var HAT='<svg class="hat" viewBox="0 0 140 110" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d5e"/><stop offset="1" stop-color="#c0121f"/></linearGradient></defs><path d="M16 88C18 46 44 16 82 12c24-2 42 12 46 38-14-10-30-8-38 4 14 8 28 20 38 34Q72 76 16 88z" fill="url(#hg)"/><path d="M8 86Q72 70 136 88c6 16-10 22-14 20Q72 96 18 108C2 104 0 92 8 86z" fill="#fff"/><circle cx="128" cy="48" r="13" fill="#fff"/><circle cx="124" cy="44" r="4" fill="#f1f5f9"/></svg>';
- [].forEach.call(document.querySelectorAll('img[src="Logo.png"]'),function(im){
-  var w=document.createElement('span');w.className='hatwrap';im.parentNode.insertBefore(w,im);w.appendChild(im);w.insertAdjacentHTML('beforeend',HAT);
+ if(!window.NY)return;
+ var SPLASH=true,root=document.documentElement,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ root.classList.add('ny');
+ function $(s){return document.querySelector(s)}
+ function sparks(el,n){for(var i=0;i<n;i++){var e=document.createElement('i'),z=8+Math.random()*14;e.className='spark';e.setAttribute('aria-hidden','true');e.style.cssText='left:'+Math.random()*96+'%;top:'+Math.random()*90+'%;width:'+z+'px;height:'+z+'px;animation-delay:'+Math.random()*2.2+'s';el.appendChild(e)}}
+ /* 1. Lời chúc lấp lánh đầu trang */
+ var head=document.createElement('div');head.className='nyhead';
+ head.innerHTML='<span class="bling">Chúc Mừng Năm Mới 2027</span><p>Ưu đãi cho tất cả khách hàng · Giảm đến 20%</p>';
+ var hw=$('.hero .wrap');hw.insertBefore(head,hw.firstChild);sparks(head,10);
+ /* 2. Khung ưu đãi */
+ $('.cp-left').innerHTML='<small>LÊN ĐẾN</small><b>20%</b><span>GIẢM</span>';
+ $('.cp-mid').innerHTML='<h2 class="bling">Ưu đãi Năm Mới 2027</h2><p>Dành cho tất cả khách hàng của Dương Stretching.</p><ul class="rates"><li>40 phút: giảm 20%</li><li>60 phút: giảm 15%</li><li>90 phút: giảm 10%</li></ul><small>Áp dụng đến hết 31/01/2027. Không cộng dồn ưu đãi khác. Mỗi khách một mã, dùng một lần.</small>';
+ /* 3. Giá trong bảng giá */
+ var deal=[[20,'220.000đ','176.000đ'],[15,'320.000đ','272.000đ'],[10,'450.000đ','405.000đ']];
+ [].forEach.call(document.querySelectorAll('#banggia .card'),function(c,i){
+  var d=deal[i];
+  c.querySelector('.price').innerHTML='<s>'+d[1]+'</s>'+d[2];
+  c.querySelector('.newp').textContent='🎆 Ưu đãi Năm Mới: giảm '+d[0]+'%';
  });
- /* 2. Lời chúc nhỏ */
- var g=document.querySelector('.hero .wrap');
- if(g){var p=document.createElement('p');p.className='xgreet';p.textContent='\uD83C\uDF84 Giáng sinh an lành từ Dương Stretching';g.insertBefore(p,g.firstChild)}
+ /* 4. Nút ưu đãi nổi */
+ $('#promo b').textContent='-20%';
+ var c=null;try{c=localStorage.getItem('dst_ny_code')}catch(e){}
+ $('#promoTxt').textContent=c?'Mã của bạn: '+c:'Năm Mới · Nhận mã';
  if(rm)return;
- /* 3. Bông tuyết lấp lánh */
- function sprite(k,z){var s=document.createElement('canvas');s.width=s.height=z;var c=s.getContext('2d'),h=z/2;
-  if(!k){var r=c.createRadialGradient(h,h,0,h,h,h);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.35,'rgba(255,255,255,.5)');r.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=r;c.fillRect(0,0,z,z)}
-  else{c.translate(h,h);c.strokeStyle='#fff';c.lineCap='round';c.lineWidth=z/15;c.shadowColor='rgba(170,215,255,.95)';c.shadowBlur=z/7;for(var i=0;i<6;i++){c.rotate(Math.PI/3);c.beginPath();c.moveTo(0,0);c.lineTo(0,h*.8);c.moveTo(0,h*.48);c.lineTo(h*.24,h*.68);c.moveTo(0,h*.48);c.lineTo(-h*.24,h*.68);c.stroke()}}
-  return s}
- var sp=[sprite(0,64),sprite(1,96)];
- var cv=document.createElement('canvas');cv.className='snow';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
- var x=cv.getContext('2d'),W,H,f=[],n=innerWidth<600?26:50,dpr=Math.min(window.devicePixelRatio||1,2),raf;
+ /* 5. Pháo hoa */
+ var cv=document.createElement('canvas');cv.className='fw';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
+ var x=cv.getContext('2d'),W,H,P=[],last=0,raf,dpr=Math.min(window.devicePixelRatio||1,2),colors=['#fcd34d','#fb7185','#fb923c','#60a5fa','#4ade80','#f0abfc','#ffffff'];
  function rs(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px';x.setTransform(dpr,0,0,dpr,0,0)}
  rs();addEventListener('resize',rs);
- for(var i=0;i<n;i++){var k=Math.random()<.3?1:0;f.push({x:Math.random()*W,y:Math.random()*H,k:k,z:k?14+Math.random()*14:6+Math.random()*12,v:.35+Math.random()*.9,s:Math.random()*6.28,t:Math.random()*6.28,tv:.03+Math.random()*.06,a:Math.random()*6.28,av:(Math.random()-.5)*.02})}
- function d(){x.clearRect(0,0,W,H);
-  f.forEach(function(o){o.y+=o.v;o.s+=.01;o.x+=Math.sin(o.s)*.4;o.t+=o.tv;o.a+=o.av;if(o.y>H+20){o.y=-20;o.x=Math.random()*W}
-   x.globalAlpha=.5+.5*Math.abs(Math.sin(o.t));
-   if(o.k){x.save();x.translate(o.x,o.y);x.rotate(o.a);x.drawImage(sp[1],-o.z/2,-o.z/2,o.z,o.z);x.restore()}
-   else x.drawImage(sp[0],o.x-o.z/2,o.y-o.z/2,o.z,o.z)});
-  x.globalAlpha=1;raf=requestAnimationFrame(d)}
- d();
- document.addEventListener('visibilitychange',function(){if(document.hidden)cancelAnimationFrame(raf);else d()});
- /* 4. Màn chào Merry Christmas (1 lần mỗi lượt xem) */
- var seen=false;try{seen=sessionStorage.getItem('dst_xs')==='1'}catch(e){}
+ var intro=true;
+ function burst(){
+  var bx=W*(.1+Math.random()*.8),by=H*(.1+Math.random()*.35),col=colors[Math.random()*colors.length|0],n=W<600?34:60,sp=W<600?3:4.5;
+  for(var i=0;i<n;i++){var a=i/n*6.283,v=sp*(.5+Math.random()*.6);P.push({x:bx,y:by,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:col})}
+ }
+ function draw(t){
+  /* dày lúc mới vào, sau đó thưa lại để khách dễ đọc */
+  if(t-last>(intro?500:2600)){burst();last=t}
+  x.clearRect(0,0,W,H);x.lineCap='round';x.lineWidth=2.4;
+  P=P.filter(function(p){return p.l>0});
+  P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vx*=.965;p.vy=p.vy*.965+.045;p.l-=.015;
+   x.globalAlpha=Math.max(p.l,0)*(Math.random()<.15?.35:1);x.strokeStyle=p.c;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*2.5,p.y-p.vy*2.5);x.stroke()});
+  x.globalAlpha=1;raf=requestAnimationFrame(draw);
+ }
+ raf=requestAnimationFrame(draw);
+ document.addEventListener('visibilitychange',function(){cancelAnimationFrame(raf);if(!document.hidden)raf=requestAnimationFrame(draw)});
+ setTimeout(function(){intro=false},6000);
+ /* 6. Màn chào (1 lần mỗi lượt xem) */
+ var seen=false;try{seen=sessionStorage.getItem('dst_ny')==='1'}catch(e){}
  if(!SPLASH||seen)return;
- try{
-  var s=document.createElement('div');s.id='xsplash';s.setAttribute('role','dialog');s.setAttribute('aria-label','Chúc mừng Giáng sinh');
-  s.innerHTML='<div class="xs-in"><div class="xs-t" aria-label="Merry Christmas">Merry<br>Christmas</div><div class="xs-y">2026</div><p class="xs-s">Dương Stretching chúc bạn một mùa Giáng sinh nhẹ người, an lành</p><div class="xs-h">Chạm để vào web</div></div>';
-  for(var j=0;j<18;j++){var e=document.createElement('i'),z=8+Math.random()*18;e.className='xs-sp';e.style.cssText='left:'+Math.random()*100+'%;top:'+(8+Math.random()*84)+'%;width:'+z+'px;height:'+z+'px;animation-delay:'+(Math.random()*2.4)+'s';s.appendChild(e)}
-  document.body.appendChild(s);root.style.overflow='hidden';
-  var done=false;function close(){if(done)return;done=true;s.classList.add('out');root.style.overflow='';setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s)},700)}
-  s.addEventListener('click',close);addEventListener('keydown',function(ev){if(ev.key==='Escape')close()});setTimeout(close,3300);
-  sessionStorage.setItem('dst_xs','1');
- }catch(err){var o=document.getElementById('xsplash');if(o)o.parentNode.removeChild(o);root.style.overflow=''}
+ var s=document.createElement('div');s.id='nysplash';s.setAttribute('role','dialog');s.setAttribute('aria-label','Chúc mừng năm mới 2027');
+ s.innerHTML='<div><div class="bling">Chúc Mừng<br>Năm Mới</div><div class="bling yr">2027</div><p>Dương Stretching chúc bạn một năm mới khỏe mạnh, nhẹ người. Ưu đãi giảm đến 20%.</p><small>Chạm để vào web</small></div>';
+ sparks(s,24);document.body.appendChild(s);cv.classList.add('front');root.style.overflow='hidden';
+ var done=false;function close(){if(done)return;done=true;s.classList.add('out');cv.classList.remove('front');root.style.overflow='';setTimeout(function(){s.remove()},700)}
+ s.addEventListener('click',close);addEventListener('keydown',function(e){if(e.key==='Escape')close()});setTimeout(close,4500);
+ try{sessionStorage.setItem('dst_ny','1')}catch(e){}
 })();
 </script>
-<!-- HẾT KHỐI GIÁNG SINH -->
+<!-- HẾT KHỐI NĂM MỚI -->
 <div class="fab">
  <a href="https://www.facebook.com/profile.php?id=100063481373618" target="_blank" rel="noopener" aria-label="Facebook Dương Stretching"><img src="facebook.png" alt=""></a>
  <a href="https://zalo.me/0961014099" target="_blank" rel="noopener" aria-label="Nhắn Zalo đặt lịch"><img src="zalo.png" alt=""></a>
